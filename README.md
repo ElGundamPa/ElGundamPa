@@ -4,9 +4,9 @@
 
 <div align="center">
 
-<img width="100%" src="./assets/header.svg" alt="GUNDAM // full stack + offensive security" />
+<img width="100%" src="./assets/header.svg" alt="GUNDAM // ai engineer · claude code · full stack" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=FF0033&center=true&vCenter=true&width=700&lines=%5B+root%40gundam+%5D%24+whoami;Full+Stack+Developer;Cybersecurity+%7C+Red+Team;AI+Engineer+%7C+Claude+Expert;I+build+it.+I+break+it.+I+secure+it." alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=FF0033&center=true&vCenter=true&width=720&lines=%5B+gundam%40claude+%5D%24+whoami;AI+Engineer+%7C+Claude+Code+Power+User;Agentes+%C2%B7+MCP+%C2%B7+Skills+%C2%B7+Hooks;De+la+idea+a+producci%C3%B3n+con+IA;Construyo+r%C3%A1pido.+Verifico+todo." alt="typing" />
 
 <a href="https://github.com/ElGundamPa"><img src="https://img.shields.io/github/followers/ElGundamPa?label=followers&style=for-the-badge&logo=github&color=FF0033&labelColor=0d0d0d" /></a>
 <a href="https://instagram.com/gundamsb"><img src="https://img.shields.io/badge/instagram-gundamsb-FF0033?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d0d0d" /></a>
@@ -17,7 +17,7 @@
 <img width="100%" src="./assets/divider.svg" />
 
 <div align="center">
-  <img width="90%" src="./assets/terminal.svg" alt="terminal session" />
+  <img width="90%" src="./assets/terminal.svg" alt="sesión de terminal con Claude Code" />
 </div>
 
 <img width="100%" src="./assets/divider.svg" />
@@ -27,183 +27,128 @@
 ```yaml
 user:        Gundam (ElGundamPa)
 pronouns:    he/him
-role:        Full Stack Developer // Offensive Security // AI Engineer
-dev:         [ web apps, APIs, iOS apps, dashboards, automation ]
-security:    [ pentesting, web app security, network security, red team tooling ]
-ai:          [ claude expert, AI agents, MCP servers, RAG, prompt engineering, AI-assisted security ]
-approach:    secure-by-design + AI-native — I build it with AI, then I try to break it
-currently:   building rootfury, netguard, shinra & byframe
-learning:    [ exploit development, cloud security, system design ]
-motto:       "Ship fast. Ship secure."
+role:        AI Engineer // Claude Code power user // Full Stack
+focus:       productos reales con IA, de la idea al deploy
+ai:          [ claude code, anthropic api, agentes, mcp, skills, hooks ]
+ships:       [ web apps, PWAs, dashboards, apps iOS, automatizaciones ]
+edge:        seguridad: sé cómo se rompe lo que construyo
+currently:   oportuna · lluvia · plata-clara
+exploring:   cada modelo y herramienta nueva, en algo real
+motto:       "Ship fast. Ship verified."
 ```
+
+<img width="100%" src="./assets/divider.svg" />
+
+### `> claude --how-i-work`
+
+> No uso la IA para autocompletar. Diseño **sistemas de trabajo** con Claude: un agente que planea, subagentes que investigan en paralelo, hooks que verifican, y yo decidiendo qué se publica.
+
+| Capa | Lo que hago |
+|---|---|
+| 🧠 **Claude Code** | Mi entorno de desarrollo diario. Configuro **skills** propias, **subagentes** especializados, **hooks** que validan cada cambio, slash commands y memoria persistente por proyecto. |
+| 🔌 **MCP** | Conecto Claude a datos y herramientas reales: APIs públicas, navegador, archivos, servicios. Escribo servidores MCP cuando no existe el conector. |
+| ⚙️ **Anthropic API** | Tool use, streaming, *prompt caching*, salidas estructuradas y *extended thinking* para productos que usan IA por dentro. |
+| 🤖 **Agentes** | Bucles plan → acción → verificación, orquestación multi-agente, control de alcance y evaluación de resultados (ver **shinra / TENSEI**). |
+| 🛡️ **Seguridad en IA** | *Prompt injection*, jailbreaks, red teaming de LLMs (OWASP Top 10 for LLM), sandboxing y permisos mínimos para agentes. |
+| 🧪 **Herramientas nuevas** | Pruebo cada modelo, SDK y herramienta que sale apenas sale — y me quedo solo con lo que aguanta un proyecto real. |
+
+```diff
++ idea ─▶ subagentes investigan ─▶ código + tests ─▶ revisión ─▶ deploy ─▶ verificado
+```
+
+<img width="100%" src="./assets/divider.svg" />
+
+### `> ls ~/projects --built-with=claude`
+
+| Proyecto | Qué hace | Stack | Acceso |
+|---|---|---|---|
+| 📡 **[oportuna](https://github.com/ElGundamPa/oportuna)** · [demo](https://elgundampa.github.io/oportuna/) | Radar de licitaciones de **SECOP II** para pymes y equipos comerciales en Colombia: encuentra los procesos que te sirven antes que la competencia. | `JavaScript` `Datos abiertos` `GitHub Pages` | 🌐 Público |
+| 🌧️ **[lluvia](https://github.com/ElGundamPa/lluvia)** · [demo](https://elgundampa.github.io/lluvia/) | ¿Está lloviendo en tu casa? Mapa casi en tiempo real del Valle de Aburrá con **6 fuentes** (SIATA, Open-Meteo, NASA GOES…), funciona sin conexión y **se vigila sola** con una revisión diaria automática. | `JavaScript` `PWA` `GitHub Actions` | 🌐 Público |
+| 💰 **[plata-clara](https://github.com/ElGundamPa/plata-clara)** · [demo](https://elgundampa.github.io/plata-clara/) | App de finanzas personales instalable: tus datos **nunca salen de tu dispositivo**. | `TypeScript` `PWA` | 🌐 Público |
+| 🎬 **[byframe](https://github.com/ElGundamPa/byframe)** · [demo](https://byframe.vercel.app) | Portafolio y panel de administración para una productora audiovisual: subida de video, streaming HLS/MP4, auth con Row Level Security y medios en Cloudflare R2. | `Next.js 15` `Supabase` `Cloudflare R2` | 🌐 Público |
+| 🧵 **[oturukistpedia](https://github.com/ElGundamPa/oturukistpedia)** · [demo](https://oturukistpedia.vercel.app) | Enciclopedia textil para diseñadoras de moda: catálogo de telas, combinador por textura/rigidez/caída y búsqueda con <kbd>Ctrl</kbd>+<kbd>K</kbd>. | `Next.js` `React` `Tailwind` | 🌐 Público |
+| ⚡ **shinra** | Framework de agentes IA para seguridad ofensiva con motor **TENSEI**: planificador adaptativo, políticas de alcance, evidencias persistentes e informes JSON/HTML. Probado en laboratorio Docker contra OWASP Juice Shop. | `Python` `Agentes IA` `Docker` | 🔒 Privado |
+| 🔥 **rootfury** · [demo](https://rootfury.vercel.app) | PWA para aprender ciberseguridad e IA desde cero: lecciones, quizzes y retos en una terminal simulada. | `React` `Vite` `PWA` | 🔒 Privado |
+
+<div align="center">
+
+```diff
++ ¿Quieres ver el código de un proyecto privado o construir algo con IA juntos? Escríbeme.
+```
+
+<a href="https://instagram.com/gundamsb"><img src="https://img.shields.io/badge/Hablemos-Instagram_@gundamsb-FF0033?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d0d0d" /></a>
+
+</div>
 
 <img width="100%" src="./assets/divider.svg" />
 
 ### `> ls ~/arsenal/`
 
 <details open>
-<summary><b>🤖 AI / LLM Engineering</b></summary>
+<summary><b>🤖 IA / LLMs</b></summary>
 <br>
 
 ![Claude](https://img.shields.io/badge/Claude-0d0d0d?style=for-the-badge&logo=claude&logoColor=FF0033)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-0d0d0d?style=for-the-badge&logo=claude&logoColor=FF0033)
 ![Anthropic API](https://img.shields.io/badge/Anthropic_API-0d0d0d?style=for-the-badge&logo=anthropic&logoColor=FF0033)
 ![MCP](https://img.shields.io/badge/MCP-0d0d0d?style=for-the-badge&logo=modelcontextprotocol&logoColor=FF0033)
+![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-0d0d0d?style=for-the-badge&logo=vercel&logoColor=FF0033)
 ![OpenAI](https://img.shields.io/badge/OpenAI-0d0d0d?style=for-the-badge)
 ![Gemini](https://img.shields.io/badge/Gemini-0d0d0d?style=for-the-badge&logo=googlegemini&logoColor=FF0033)
 ![Ollama](https://img.shields.io/badge/Ollama-0d0d0d?style=for-the-badge&logo=ollama&logoColor=FF0033)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-0d0d0d?style=for-the-badge&logo=huggingface&logoColor=FF0033)
 ![LangChain](https://img.shields.io/badge/LangChain-0d0d0d?style=for-the-badge&logo=langchain&logoColor=FF0033)
-![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-0d0d0d?style=for-the-badge&logo=vercel&logoColor=FF0033)
-
-```yaml
-claude:
-  - Claude Code como copiloto diario: agentes, subagentes, skills, hooks y workflows
-  - Anthropic API: tool use, streaming, prompt caching, structured outputs
-  - Model Context Protocol (MCP): servidores y conectores propios
-agents:
-  - Agentes autónomos con planificación, herramientas y verificación (ver shinra / TENSEI)
-  - Orquestación multi-agente y evaluación de resultados
-llm_engineering:
-  - Prompt engineering avanzado y system prompts
-  - RAG, embeddings y búsqueda semántica
-  - Modelos locales con Ollama para datos sensibles
-ai_security:
-  - Prompt injection, jailbreaks y red teaming de LLMs (OWASP Top 10 for LLM)
-  - Guardrails, sandboxing y control de alcance en agentes
-```
 
 </details>
 
-<details open>
-<summary><b>🎨 Frontend</b></summary>
+<details>
+<summary><b>🛠️ Construir (frontend, backend, datos)</b></summary>
 <br>
 
+![TypeScript](https://img.shields.io/badge/TypeScript-0d0d0d?style=for-the-badge&logo=typescript&logoColor=FF0033)
+![Python](https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=FF0033)
+![Swift](https://img.shields.io/badge/Swift-0d0d0d?style=for-the-badge&logo=swift&logoColor=FF0033)
 ![React](https://img.shields.io/badge/React-0d0d0d?style=for-the-badge&logo=react&logoColor=FF0033)
 ![Next.js](https://img.shields.io/badge/Next.js-0d0d0d?style=for-the-badge&logo=nextdotjs&logoColor=FF0033)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-0d0d0d?style=for-the-badge&logo=tailwindcss&logoColor=FF0033)
-![HTML5](https://img.shields.io/badge/HTML5-0d0d0d?style=for-the-badge&logo=html5&logoColor=FF0033)
-![CSS3](https://img.shields.io/badge/CSS3-0d0d0d?style=for-the-badge&logo=css&logoColor=FF0033)
 ![Vite](https://img.shields.io/badge/Vite-0d0d0d?style=for-the-badge&logo=vite&logoColor=FF0033)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-0d0d0d?style=for-the-badge&logo=swift&logoColor=FF0033)
-
-</details>
-
-<details open>
-<summary><b>🧠 Backend & APIs</b></summary>
-<br>
-
 ![Node.js](https://img.shields.io/badge/Node.js-0d0d0d?style=for-the-badge&logo=nodedotjs&logoColor=FF0033)
-![Express](https://img.shields.io/badge/Express-0d0d0d?style=for-the-badge&logo=express&logoColor=FF0033)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0d0d0d?style=for-the-badge&logo=fastapi&logoColor=FF0033)
-![Flask](https://img.shields.io/badge/Flask-0d0d0d?style=for-the-badge&logo=flask&logoColor=FF0033)
-![REST](https://img.shields.io/badge/REST_API-0d0d0d?style=for-the-badge&logo=openapiinitiative&logoColor=FF0033)
-![JWT](https://img.shields.io/badge/JWT-0d0d0d?style=for-the-badge&logo=jsonwebtokens&logoColor=FF0033)
-
-</details>
-
-<details open>
-<summary><b>🗄️ Databases</b></summary>
-<br>
-
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d0d0d?style=for-the-badge&logo=postgresql&logoColor=FF0033)
-![MongoDB](https://img.shields.io/badge/MongoDB-0d0d0d?style=for-the-badge&logo=mongodb&logoColor=FF0033)
-![MySQL](https://img.shields.io/badge/MySQL-0d0d0d?style=for-the-badge&logo=mysql&logoColor=FF0033)
-![Redis](https://img.shields.io/badge/Redis-0d0d0d?style=for-the-badge&logo=redis&logoColor=FF0033)
 ![Supabase](https://img.shields.io/badge/Supabase-0d0d0d?style=for-the-badge&logo=supabase&logoColor=FF0033)
 ![Prisma](https://img.shields.io/badge/Prisma-0d0d0d?style=for-the-badge&logo=prisma&logoColor=FF0033)
+![Redis](https://img.shields.io/badge/Redis-0d0d0d?style=for-the-badge&logo=redis&logoColor=FF0033)
 
 </details>
 
-<details open>
-<summary><b>🗡️ Offensive / Pentesting</b></summary>
+<details>
+<summary><b>🚀 Desplegar</b></summary>
 <br>
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-0d0d0d?style=for-the-badge&logo=kalilinux&logoColor=FF0033)
-![Parrot OS](https://img.shields.io/badge/Parrot_OS-0d0d0d?style=for-the-badge&logo=parrotsecurity&logoColor=FF0033)
-![Metasploit](https://img.shields.io/badge/Metasploit-0d0d0d?style=for-the-badge&logo=metasploit&logoColor=FF0033)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-0d0d0d?style=for-the-badge&logo=burpsuite&logoColor=FF0033)
-![Nmap](https://img.shields.io/badge/Nmap-0d0d0d?style=for-the-badge&logo=gnubash&logoColor=FF0033)
-![OWASP](https://img.shields.io/badge/OWASP-0d0d0d?style=for-the-badge&logo=owasp&logoColor=FF0033)
-![Hashcat](https://img.shields.io/badge/Hashcat-0d0d0d?style=for-the-badge&logo=hackaday&logoColor=FF0033)
-![SQLMap](https://img.shields.io/badge/SQLMap-0d0d0d?style=for-the-badge&logo=databricks&logoColor=FF0033)
-
-</details>
-
-<details open>
-<summary><b>🛡️ Network / Defensive / Reversing</b></summary>
-<br>
-
-![Wireshark](https://img.shields.io/badge/Wireshark-0d0d0d?style=for-the-badge&logo=wireshark&logoColor=FF0033)
-![Ghidra](https://img.shields.io/badge/Ghidra-0d0d0d?style=for-the-badge&logo=ghidra&logoColor=FF0033)
-![Tor](https://img.shields.io/badge/Tor-0d0d0d?style=for-the-badge&logo=torproject&logoColor=FF0033)
-![WireGuard](https://img.shields.io/badge/WireGuard-0d0d0d?style=for-the-badge&logo=wireguard&logoColor=FF0033)
-![VirusTotal](https://img.shields.io/badge/VirusTotal-0d0d0d?style=for-the-badge&logo=virustotal&logoColor=FF0033)
-
-</details>
-
-<details open>
-<summary><b>💻 Languages</b></summary>
-<br>
-
-![Python](https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=FF0033)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d0d0d?style=for-the-badge&logo=typescript&logoColor=FF0033)
-![Swift](https://img.shields.io/badge/Swift-0d0d0d?style=for-the-badge&logo=swift&logoColor=FF0033)
-![Bash](https://img.shields.io/badge/Bash-0d0d0d?style=for-the-badge&logo=gnubash&logoColor=FF0033)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d0d0d?style=for-the-badge&logo=javascript&logoColor=FF0033)
-![PowerShell](https://img.shields.io/badge/PowerShell-0d0d0d?style=for-the-badge&logo=gnometerminal&logoColor=FF0033)
-
-</details>
-
-<details open>
-<summary><b>☁️ DevOps / Cloud / Tools</b></summary>
-<br>
-
-![Linux](https://img.shields.io/badge/Linux-0d0d0d?style=for-the-badge&logo=linux&logoColor=FF0033)
-![Docker](https://img.shields.io/badge/Docker-0d0d0d?style=for-the-badge&logo=docker&logoColor=FF0033)
-![Git](https://img.shields.io/badge/Git-0d0d0d?style=for-the-badge&logo=git&logoColor=FF0033)
 ![Vercel](https://img.shields.io/badge/Vercel-0d0d0d?style=for-the-badge&logo=vercel&logoColor=FF0033)
-![AWS](https://img.shields.io/badge/AWS-0d0d0d?style=for-the-badge&logo=amazonwebservices&logoColor=FF0033)
-![Nginx](https://img.shields.io/badge/Nginx-0d0d0d?style=for-the-badge&logo=nginx&logoColor=FF0033)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d0d0d?style=for-the-badge&logo=githubactions&logoColor=FF0033)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-0d0d0d?style=for-the-badge&logo=cloudflare&logoColor=FF0033)
-![VS Code](https://img.shields.io/badge/VS_Code-0d0d0d?style=for-the-badge&logo=vscodium&logoColor=FF0033)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d0d0d?style=for-the-badge&logo=githubactions&logoColor=FF0033)
+![Docker](https://img.shields.io/badge/Docker-0d0d0d?style=for-the-badge&logo=docker&logoColor=FF0033)
+![AWS](https://img.shields.io/badge/AWS-0d0d0d?style=for-the-badge&logo=amazonwebservices&logoColor=FF0033)
+![Linux](https://img.shields.io/badge/Linux-0d0d0d?style=for-the-badge&logo=linux&logoColor=FF0033)
+![Git](https://img.shields.io/badge/Git-0d0d0d?style=for-the-badge&logo=git&logoColor=FF0033)
 
 </details>
 
-<details open>
-<summary><b>🏴 Training Grounds</b></summary>
+<details>
+<summary><b>🛡️ Seguridad</b></summary>
 <br>
 
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-0d0d0d?style=for-the-badge&logo=burpsuite&logoColor=FF0033)
+![OWASP](https://img.shields.io/badge/OWASP-0d0d0d?style=for-the-badge&logo=owasp&logoColor=FF0033)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-0d0d0d?style=for-the-badge&logo=kalilinux&logoColor=FF0033)
+![Wireshark](https://img.shields.io/badge/Wireshark-0d0d0d?style=for-the-badge&logo=wireshark&logoColor=FF0033)
 ![Hack The Box](https://img.shields.io/badge/Hack_The_Box-0d0d0d?style=for-the-badge&logo=hackthebox&logoColor=FF0033)
 ![TryHackMe](https://img.shields.io/badge/TryHackMe-0d0d0d?style=for-the-badge&logo=tryhackme&logoColor=FF0033)
 ![PortSwigger Academy](https://img.shields.io/badge/PortSwigger_Academy-0d0d0d?style=for-the-badge&logo=burpsuite&logoColor=FF0033)
 
 </details>
-
-<img width="100%" src="./assets/divider.svg" />
-
-### `> ./projects --list`
-
-| Proyecto | Descripción | Stack | Acceso |
-|---|---|---|---|
-| ⚡ **shinra** | Framework de seguridad ofensiva con motor **TENSEI**: reconocimiento TCP/HTTP no destructivo, políticas de alcance, planificador adaptativo con agentes IA, evidencias persistentes e informes JSON/HTML. Probado contra OWASP Juice Shop en laboratorio Docker. | `Python` `Docker` `TUI` | 🔒 Privado |
-| 🛡️ **netguard** | Centro de operaciones (NOC) en terminal para Arch Linux: dashboard de 8 paneles con gráficas en vivo, descubrimiento de red autorizado con Nmap/ARP y monitoreo MikroTik REST de solo lectura. | `Python` `Textual` `Rich` `SQLite` | 🔒 Privado |
-| 🔥 **rootfury** · [demo](https://rootfury.vercel.app) | PWA para aprender ciberseguridad desde cero: redes, terminal Linux, defensa web, criptografía, pentesting ético, Python e IA, con lecciones, quizzes y retos en una terminal simulada. | `React` `Vite` `PWA` | 🔒 Privado |
-| 🎬 **[byframe](https://github.com/ElGundamPa/byframe)** · [demo](https://byframe.vercel.app) | Portafolio y panel de administración para una productora audiovisual: subida de video, streaming HLS/MP4, auth con Row Level Security y medios servidos desde Cloudflare R2. | `Next.js 15` `Supabase` `Tailwind` `Cloudflare R2` | 🌐 Público |
-| 🧵 **[oturukistpedia](https://github.com/ElGundamPa/oturukistpedia)** · [demo](https://oturukistpedia.vercel.app) | Enciclopedia textil tipo Wikipedia para diseñadoras de moda: catálogo de telas, combinador por textura/rigidez/caída y búsqueda global con <kbd>Ctrl</kbd>+<kbd>K</kbd>. | `Next.js` `React` `Tailwind` | 🌐 Público |
-| 📱 **Terminal** | Dashboard personal nativo para iPhone. | `Swift` `SwiftUI` | 🔒 Privado |
-
-<div align="center">
-
-```diff
-- [ACCESS RESTRICTED] La mayoría de mis repositorios son privados.
-+ ¿Quieres ver el código o colaborar? Contáctame y te doy acceso.
-```
-
-<a href="https://instagram.com/gundamsb"><img src="https://img.shields.io/badge/Pedir_acceso-Instagram_@gundamsb-FF0033?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d0d0d" /></a>
-
-</div>
 
 <img width="100%" src="./assets/divider.svg" />
 
@@ -215,8 +160,6 @@ ai_security:
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ElGundamPa&theme=github_dark" />
 
 <img src="https://streak-stats.demolab.com?user=ElGundamPa&hide_border=true&background=0d0d0d&ring=FF0033&fire=FF0033&currStreakLabel=FF0033&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=333333" />
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ElGundamPa&theme=github_dark" />
 
 </div>
 
@@ -238,10 +181,9 @@ ai_security:
 <div align="center">
 
 ```diff
-- [!] Todo lo publicado aquí es con fines educativos y de hacking ético.
-+ [✓] Solo pruebo sistemas con autorización explícita.
++ [✓] La IA escribe rápido. Yo verifico, pruebo y respondo por lo que se publica.
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=500&lines=connection+closed+by+remote+host...;session+terminated.+stay+paranoid." alt="footer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=520&lines=claude+session+saved.;next+build+loading..." alt="footer" />
 
 </div>
